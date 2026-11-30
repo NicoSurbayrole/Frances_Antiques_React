@@ -1,0 +1,9 @@
+.header__menuContainer {
+    border: 1px solid #c69d2322;
+    background-color: #c69d2322;
+    justify-content: center;
+    margin-right: 20px;
+    padding: 2px;
+    border-radius: 5px;
+    visibility: hidden;
+}

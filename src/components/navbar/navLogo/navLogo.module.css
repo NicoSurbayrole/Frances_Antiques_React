@@ -1,0 +1,28 @@
+.header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 40px;
+    padding: 5px;
+}
+
+.header__logoIcon {
+    color: var(--primary-color);
+}
+
+.header_logoLink {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header__logoTitle {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.header__logoSubtitle {
+    font-size: 0.9rem;
+    color: var(--text-color-500);
+    font-weight: 200;
+}

@@ -1,0 +1,12 @@
+.headerNav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg-color-800);
+  color: var(--text-color-100);
+  border-bottom: 1px solid rgba(198, 157, 35, 0.15);
+}
+
