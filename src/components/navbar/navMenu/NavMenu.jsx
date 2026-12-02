@@ -1,29 +1,33 @@
 import styles from "./navMenu.module.css";
-
+import { Link } from "react-router-dom";
 export const NavMenu = () => {
     return (
         <nav className={`${styles.navbar} navbar`}>
             <ul className={`${styles.navbar__lista} navbar__lista`}>
-                <a href="#">
-                    <li className={`${styles.navbar__link} navbar__link`}>INICIO</li>
-                </a>
-                <a href="#">
-                    <li className={`${styles.navbar__link} navbar__link`} >PRODUCTOS</li>
-                </a>
-                <a href="#">
-                    <li className={`${styles.navbar__link} navbar__link`}>SOBRE NOSOTROS</li>
-                </a>
-                <a href="#">
-                    <li className={`${styles.navbar__link} navbar__link`}>CONTACTO</li>
-                </a>
-                <a href="https://elfrancesantiques.com.ar/sistema/app_Login/" target="_blank" rel="noreferrer noopener">
-                    <li className={`${styles.navbar__link} ${styles.navbar__linkRemate} navbar__link`}>
+                <li className={`${styles.navbar__link} navbar__link`}>
+                    <Link to="/">INICIO</Link>
+                </li>
+                <li className={`${styles.navbar__link} navbar__link`}>
+                    <Link to="/productos">PRODUCTOS</Link>
+                </li>
+                <li className={`${styles.navbar__link} navbar__link`}>
+                    <Link to="/sobre-nosotros">SOBRE NOSOTROS</Link>
+                </li>
+                <li className={`${styles.navbar__link} navbar__link`}>
+                    <Link to="/aboutUs">CONTACTO</Link>
+                </li>
+                <li className={`${styles.navbar__link} ${styles.navbar__linkRemate} navbar__link`}>
+                    <a
+                        href="https://elfrancesantiques.com.ar/sistema/app_Login/"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                    >
                         SALA DE REMATES ONLINE
-                    </li>
-                </a>
-                <a className={styles.isAdmin} href="#">
-                    <li className={`${styles.navbar__link} navbar__link`}>ADMIN</li>
-                </a>
+                    </a>
+                </li>
+                <li className={`${styles.navbar__link} navbar__link ${styles.isAdmin}`}>
+                    <Link to="/admin">ADMIN</Link>
+                </li>
             </ul>
         </nav>
     )
