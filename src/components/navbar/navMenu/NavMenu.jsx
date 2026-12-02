@@ -11,10 +11,10 @@ export const NavMenu = () => {
                     <Link to="/productos">PRODUCTOS</Link>
                 </li>
                 <li className={`${styles.navbar__link} navbar__link`}>
-                    <Link to="/sobre-nosotros">SOBRE NOSOTROS</Link>
+                    <Link to="/aboutUs">SOBRE NOSOTROS</Link>
                 </li>
                 <li className={`${styles.navbar__link} navbar__link`}>
-                    <Link to="/aboutUs">CONTACTO</Link>
+                    <Link to="/contacto">CONTACTO</Link>
                 </li>
                 <li className={`${styles.navbar__link} ${styles.navbar__linkRemate} navbar__link`}>
                     <a
