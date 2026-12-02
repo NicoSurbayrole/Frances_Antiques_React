@@ -1,0 +1,16 @@
+.nosotros {
+    min-height: 100vh;
+    padding: 4rem 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    background-color: var(--bg-color-600);
+}
+
+.nosotros__articleImg_contain {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+}

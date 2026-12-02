@@ -1,0 +1,7 @@
+.nosotros__articleImg {
+    object-fit: cover;
+    max-height: 400px;
+    border: 1px solid var(--brd-color);
+    box-shadow: 0 2px 12px rgba(198, 157, 35, 0.3);
+    border-radius: 5px;
+}

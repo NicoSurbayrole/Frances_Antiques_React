@@ -1,0 +1,42 @@
+@media (max-width:900px) {
+    .nosotros {
+        padding-top: 20px;
+    }
+
+    .nosotros__title {
+        font-size: 2rem;
+    }
+
+    .nosotros__articleImg_contain {
+        gap: 30px;
+    }
+
+    .nosotros__articleInfo_contain {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .nosotros__title {
+        font-size: 1.6rem;
+    }
+
+    .nosotros__articleInfo_contain {
+        padding-inline: 20px;
+    }
+
+    .nosotros__articeInfo_title {
+        font-size: 1rem;
+    }
+
+    .nosotros__parrafoContain {
+        font-size: 0.9rem;
+        flex-wrap: wrap;
+    }
+
+    .nosotrosSuscribite {
+        width: 100%;
+        padding: 10px;
+    }
+}

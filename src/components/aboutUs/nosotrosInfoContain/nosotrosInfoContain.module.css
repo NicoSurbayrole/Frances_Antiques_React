@@ -1,0 +1,12 @@
+.nosotros__articleInfo_contain {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.nosotros__parrafo-contain p {
+    opacity: 0.5;
+    text-align: justify;
+    letter-spacing: 1px;
+    line-height: 20px;
+}
