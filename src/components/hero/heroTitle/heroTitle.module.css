@@ -1,0 +1,25 @@
+.hero__title {
+    font-size: 4.2rem;
+    color: var(--text-color-100);
+    font-weight: 600;
+    position: relative;
+    letter-spacing: 2px;
+  }
+  
+  .hero__title::before {
+    content: "";
+    height: 2px;
+    width: 80px;
+    position: absolute;
+    bottom: -10px;
+    right: 50%;
+    transform: translateX(50%);
+    background-color: var(--bg-btn);
+  }
+  
+  .hero__subTitle {
+    color: var(--text-color-500);
+    font-weight: 300;
+    font-size: 1.4rem;
+    letter-spacing: 5px;
+  }

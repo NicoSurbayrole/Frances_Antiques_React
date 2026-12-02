@@ -1,0 +1,62 @@
+@media (max-width: 950px) {
+    .hero__title {
+      font-size: 3.5rem;
+    }
+  
+    .hero__subTitle {
+      font-size: 1.2rem;
+    }
+  
+    .hero__parrafoContainer {
+      font-size: 0.9rem;
+    }
+  }
+  
+  @media (max-width: 750px) {
+    .hero__title {
+      font-size: 2.5rem;
+    }
+  
+    .hero__subTitle {
+      font-size: 1rem;
+    }
+  
+    .hero__parrafoContainer {
+      font-size: 0.8rem;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .hero__title {
+      font-size: 2rem;
+    }
+  
+    .hero__subTitle {
+      font-size: 0.9rem;
+    }
+  
+    .hero__btn {
+      font-size: 0.7rem;
+    }
+  }
+  
+  @media (max-width:500px) {
+    .hero {
+      justify-content: center;
+    }
+  
+    .hero__subTitle,
+    .hero__title {
+      text-align: center;
+    }
+  }
+  
+  @media (max-width:400px) {
+    .hero__title {
+      font-size: 1.4rem;
+    }
+  
+    .hero__subTitle {
+      font-size: 0.6rem;
+    }
+  }

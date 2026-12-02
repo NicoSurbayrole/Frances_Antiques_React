@@ -1,0 +1,9 @@
+.hero__parrafoContainer {
+    text-align: center;
+    color: var(--tex-color-300);
+    opacity: 0.7;
+    font-size: 1.1rem;
+    font-weight: 200;
+    letter-spacing: 1px;
+    line-height: 30px;
+  }
