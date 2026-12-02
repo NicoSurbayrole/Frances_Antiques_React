@@ -4,7 +4,7 @@ import hernanIA from "../../../assets/Hernan_Cajaraville_IA.png"
 export const NosotrosImg = () => {
     return (
         <article>
-            <img class={styles.nosotros__articleImg} src={hernanIA}
+            <img className={styles.nosotros__articleImg} src={hernanIA}
             alt="Hernan Cajaraville - El Frances Antiques" />
         </article>
     )

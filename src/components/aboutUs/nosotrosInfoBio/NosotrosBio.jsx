@@ -2,7 +2,7 @@ import styles from "../nosotrosInfoContain/nosotrosInfoContain.module.css"
 
 export const NosotrosBio = () => {
     return (
-        <div class={styles.nosotros__parrafoContain}>
+        <div className={styles.nosotros__parrafoContain}>
             <p>
                 Soy Hernan Cajaraville, martillero público especializado en
                 remates de

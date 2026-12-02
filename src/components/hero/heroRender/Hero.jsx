@@ -6,7 +6,7 @@ import "../heroQuerys.css"
 
 export const Hero = () => {
     return (
-        <section id="hero" class={styles.hero}>
+        <section id="hero" className={styles.hero}>
             <HeroTitle />
             <HeroInfo />
             <HeroBtn />

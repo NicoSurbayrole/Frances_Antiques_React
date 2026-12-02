@@ -7,7 +7,7 @@ import styles from "./nosotrosInfoContain.module.css"
 
 export const NosotrosInfoContain = () => {
     return (
-        <article class={styles.nosotros__articleInfo_contain}>
+        <article className={styles.nosotros__articleInfo_contain}>
             <NosotrosInfoTitle />
             <NosotrosBio />
             <NosotrosPropuesta />
