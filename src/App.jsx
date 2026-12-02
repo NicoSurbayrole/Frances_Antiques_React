@@ -7,13 +7,12 @@ function App() {
   return (
     <>
       <Navbar />
-      <Hero />
       <Routes>
+      <Route path="/" element={<Hero />} />
         <Route path="/aboutUs" element={<Nosotros />} />
       </Routes>
     </>
   )
-
 }
 
 export default App
