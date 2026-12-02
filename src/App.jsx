@@ -8,7 +8,7 @@ function App() {
     <>
       <Navbar />
       <Routes>
-      <Route path="/" element={<Hero />} />
+        <Route path="/" element={<Hero />} />
         <Route path="/aboutUs" element={<Nosotros />} />
       </Routes>
     </>
