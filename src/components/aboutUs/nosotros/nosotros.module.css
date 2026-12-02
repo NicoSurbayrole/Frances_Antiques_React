@@ -1,9 +1,9 @@
 .nosotros {
-    min-height: 100vh;
-    padding: 4rem 0 0;
+    height: calc(100vh - 55px);
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     gap: 60px;
     background-color: var(--bg-color-600);
 }
