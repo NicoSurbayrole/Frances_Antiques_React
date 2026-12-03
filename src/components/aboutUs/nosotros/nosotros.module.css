@@ -5,7 +5,11 @@
     align-items: center;
     justify-content: center;
     gap: 60px;
-    background-color: var(--bg-color-600);
+    background:
+        radial-gradient(circle at 50% 50%,
+            rgba(198, 157, 35, 0.12),
+            transparent 30%),
+        linear-gradient(135deg, #0f0f0f, #1a1a1a);
 }
 
 .nosotros__articleImg_contain {
