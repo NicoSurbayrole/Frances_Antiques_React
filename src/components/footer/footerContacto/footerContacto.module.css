@@ -1,0 +1,22 @@
+.footer__colum {
+    flex: 1;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+
+.footer__title {
+    color: var(--text-color-500);
+    text-transform: uppercase;
+    display: inline-block;
+    margin: 15px 0;
+}
+
+.footer__ubicacion {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    span {
+        color: #ffffffa8;
+    }
+}

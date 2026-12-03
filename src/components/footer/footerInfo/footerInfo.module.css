@@ -1,0 +1,39 @@
+.footer__colum {
+    flex: 1;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer__logoText {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer__logoTitle {
+    font-size: 1.8rem;
+}
+
+.footer__logoSubtitle {
+    color: var(--text-color-500);
+}
+
+.footer__logoIcon {
+    color: var(--primary-color);
+    align-content: center;
+}
+
+.footer__iconParrafo {
+    font-size: 0.9rem;
+    text-wrap: balance;
+    text-align: center;
+    color: #ffffffa8;
+    margin-top: 20px;
+}
