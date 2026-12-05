@@ -1,0 +1,37 @@
+.error {
+    height: calc(100vh - 130px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.errorContain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #1A1A1A;
+    border-radius: 10px;
+    gap: 20px;
+    height: 80%;
+    width: 50%;
+    box-shadow: 0 0 10px 0 var(--primary-color) ;
+}
+
+.imgError {
+    fill: var(--primary-color);
+}
+
+.textError {
+    display: inline-block;
+    font-size: 2.5rem;
+}
+
+.btnError {
+    background-color: var(--primary-color);
+    border: none;
+    cursor: pointer;
+    height: 40px;
+    width: 300px;
+    border-radius: 10px;
+}
