@@ -1,0 +1,14 @@
+.section__contacto {
+    min-height: calc(100vh- 55px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.section__formContainer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding-inline: 40px;
+}

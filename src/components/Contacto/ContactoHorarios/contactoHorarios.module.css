@@ -1,0 +1,38 @@
+.contacto__cardContain {
+    background-color: var(--bg-color-600);
+    padding: 20px;
+    border-radius: 10px;
+    width: 60%;
+    height: 160px;
+    border: 1px solid var(--brd-color);
+}
+
+.contacto__cardTitle {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-color-500);
+}
+
+.contacto__cardInfo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 16px 0;
+    font-size: 0.9rem;
+
+    svg {
+        height: 16px;
+        width: 16px;
+        object-fit: cover;
+        stroke: var(--bg-btn);
+    }
+}
+
+.contacto__cardInfo_horarios {
+    align-items: start;
+
+    div p,
+    svg {
+        margin: 5px;
+    }
+}

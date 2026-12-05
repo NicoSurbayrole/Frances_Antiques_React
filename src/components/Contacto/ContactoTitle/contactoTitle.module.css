@@ -1,0 +1,31 @@
+.section__contactoHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.section__contactoTitle {
+    font-size: 2.6rem;
+    color: var(--text-color-500);
+    position: relative;
+    padding-top: 10px;
+}
+
+.section__contactoTitle::before {
+    content: "";
+    height: 2px;
+    width: 80px;
+    position: absolute;
+    bottom: -6px;
+    right: 50%;
+    transform: translateX(50%);
+    background-color: var(--bg-btn);
+}
+
+.section__contactoParrafo {
+    padding: 1rem 0;
+    font-size: 1.2rem;
+    color: #999;
+    text-wrap: wrap;
+}

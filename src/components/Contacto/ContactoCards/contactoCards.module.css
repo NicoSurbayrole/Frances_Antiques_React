@@ -1,0 +1,8 @@
+.section__articleContacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+    height: 100%;
+}
