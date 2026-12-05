@@ -1,0 +1,124 @@
+@media (max-width: 1000px) {
+    
+    .section__formContainer {
+        padding-inline: 20px;
+    }
+
+    .contacto__cardTitle {
+        font-size: 0.85rem;
+        font-weight: 600;
+    }
+
+    .contacto__cardInfo {
+        margin: 12px 0;
+
+        & a,
+        p {
+            font-size: 0.8rem;
+            font-weight: 300;
+        }
+    }
+}
+
+@media (max-width: 900px) {
+
+    .section__contactoTitle {
+        font-size: 2rem;
+    }
+
+    .section__contactoParrafo {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .contacto__form {
+        width: 100%;
+    }
+
+    .section__formContainer {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .section__articleContacto {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .contacto__cardContain {
+        padding: 10px 15px;
+    }
+
+    .contacto__cardTitle {
+        font-size: 0.8rem;
+    }
+
+    .contacto__cardInfo_redes svg {
+        height: 20px;
+        width: 20px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .section__formContainer {
+        padding-inline: 20px;
+    }
+
+    .section__contactoTitle {
+        font-size: 1.6rem;
+    }
+
+    .section__contactoParrafo {
+        text-align: center;
+    }
+
+    .section__contacto {
+        padding: 8px;
+    }
+
+    .contacto__cardTitle {
+        font-size: 0.6rem;
+    }
+
+    .contacto__cardContain_horarios {
+        display: none;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .section__formContainer {
+        gap: 20px;
+        margin-bottom: 10px;
+    }
+
+    .section__articleContacto {
+        flex-direction: column;
+    }
+
+    .contacto__cardContain_horarios {
+        display: block;
+    }
+
+    .contacto__cardContain {
+        width: 100%;
+    }
+
+    .contacto__cardTitle {
+        font-size: 1rem;
+    }
+
+    .contacto__cardInfo {
+
+        & a,
+        p {
+            font-size: 0.95rem;
+        }
+    }
+
+}
