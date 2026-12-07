@@ -1,9 +1,10 @@
-import { Nosotros } from "./components/aboutUs/nosotros/Nosotros.jsx"
-import { Footer } from "./components/footer/footerContain/Footer.jsx"
-import { Hero } from "./components/hero/heroRender/Hero.jsx"
 import { Navbar } from "./components/navbar/nav/Navbar.jsx"
-import { NotFound } from "./components/error/notfound/NostFound.jsx"
+import { Home } from "./components/Home/HomeRender/Home.jsx"
+import { Productos } from "./components/Productos/ProductsRender/Productos.jsx"
+import { Nosotros } from "./components/aboutUs/nosotros/Nosotros.jsx"
 import { Contacto } from "./components/Contacto/ContactoRender/Contacto.jsx"
+import { Footer } from "./components/footer/footerContain/Footer.jsx"
+import { NotFound } from "./components/error/notfound/NostFound.jsx"
 import { Route, Routes } from "react-router"
 
 function App() {
@@ -11,10 +12,11 @@ function App() {
     <>
       <Navbar />
       <Routes>
-        <Route path="/" element={<Hero />} />
+        <Route path="/" element={<Home />} />
+        <Route path="/productos" element={<Productos />} />
         <Route path="/aboutUs" element={<Nosotros />} />
         <Route path="/contacto" element={<Contacto />} />
-        <Route path="/*" element={<NotFound/>} />
+        <Route path="/*" element={<NotFound />} />
       </Routes>
       <Footer />
     </>
