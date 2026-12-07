@@ -5,8 +5,6 @@ import { ProductosContext } from "../../../context/ProductosContext"
 import { useParams } from "react-router"
 import { getSingleProduct } from "../../../utils/productos/getSingleProduct.js"
 
-console.log(styles);
-
 
 export const SingleProduts = () => {
     const { productos, loading } = useContext(ProductosContext)
