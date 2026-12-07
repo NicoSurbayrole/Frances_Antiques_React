@@ -3,8 +3,8 @@ import { Footer } from "./components/footer/footerContain/Footer.jsx"
 import { Hero } from "./components/hero/heroRender/Hero.jsx"
 import { Navbar } from "./components/navbar/nav/Navbar.jsx"
 import { NotFound } from "./components/error/notfound/NostFound.jsx"
-import { Route, Routes } from "react-router-dom"
 import { Contacto } from "./components/Contacto/ContactoRender/Contacto.jsx"
+import { Route, Routes } from "react-router"
 
 function App() {
   return (
