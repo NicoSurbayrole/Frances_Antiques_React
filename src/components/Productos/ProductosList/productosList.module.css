@@ -1,0 +1,77 @@
+.product__card {
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    padding: 4px;
+    border: 1px solid #c69d2380;
+    background-color: var(--bg-color-600);
+}
+
+.product__img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.product__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 5px 0;
+    flex-grow: 1;
+}
+
+.product__title {
+    color: var(--text-color-500);
+    font-size: 1rem;
+    text-align: center;
+}
+
+.product__precio {
+    color: #fff;
+    text-transform: uppercase;
+    margin-top: auto;
+}
+
+.product__btnVerProducto {
+    opacity: 1;
+    border: 1px solid var(--brd-color);
+    border-radius: 5px;
+    padding: 4px 15px;
+    cursor: pointer;
+    z-index: 1;
+    background-color: transparent;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.6s ease, border-color 0.6s ease;
+
+    & a {
+        text-decoration: none;
+        color: var(--primary-color);
+    }
+}
+
+.product__btnVerProducto::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #c69d23;
+    z-index: -1;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.6s ease;
+}
+
+.product__btnVerProducto:hover a {
+    color: #ffffff;
+}
+
+.product__btnVerProducto:hover::before {
+    transform: scaleX(1);
+}

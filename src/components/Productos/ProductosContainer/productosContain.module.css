@@ -1,0 +1,16 @@
+.container {
+    position: relative;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.productos__container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1115px;
+}
