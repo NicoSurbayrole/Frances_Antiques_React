@@ -1,5 +1,5 @@
 import styles from "./navMenu.module.css";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 export const NavMenu = () => {
     return (
         <nav className={`${styles.navbar} navbar`}>
