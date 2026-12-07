@@ -6,6 +6,7 @@ import { Contacto } from "./components/Contacto/ContactoRender/Contacto.jsx"
 import { Footer } from "./components/footer/footerContain/Footer.jsx"
 import { NotFound } from "./components/error/notfound/NostFound.jsx"
 import { Route, Routes } from "react-router"
+import { SingleProduts } from "./components/Productos/SingleProducts/SingleProducts.jsx"
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/productos" element={<Productos />} />
+        <Route path="/producto/:id" element={<SingleProduts />} />
         <Route path="/aboutUs" element={<Nosotros />} />
         <Route path="/contacto" element={<Contacto />} />
         <Route path="/*" element={<NotFound />} />
