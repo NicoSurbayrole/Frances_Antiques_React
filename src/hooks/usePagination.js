@@ -1,8 +1,7 @@
-import { useProductos } from "./useProductos";
 import { useState } from "react";
 
-export const usePagination = () => {
-    const { productos, loading } = useProductos()
+export const usePagination = (productos) => {
+    
     const [currentPage, setCurrentPage] = useState(1)
 
     const productPerPage = 12;
@@ -18,7 +17,6 @@ export const usePagination = () => {
         currentPage,
         totalPages,
         setCurrentPage,
-        productsToRender,
-        loading
+        productsToRender
     }
 }

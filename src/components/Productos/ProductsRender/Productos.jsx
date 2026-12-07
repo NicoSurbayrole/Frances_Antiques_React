@@ -1,5 +1,8 @@
 import styles from "./productos.module.css"
 
+import { useContext } from "react"
+import { ProductosContext } from "../../../context/ProductosContext.jsx"
+
 import { usePagination } from "../../../hooks/usePagination.js"
 
 import { Paginacion } from "../../Paginacion/PaginacionRender/Paginacion.jsx"
@@ -7,12 +10,13 @@ import { ProductosContain } from "../ProductosContainer/ProductosContainer.jsx"
 
 
 export const Productos = () => {
-    const { 
+    const { productos, loading } = useContext(ProductosContext)
+    
+    const {
         currentPage,
         totalPages,
         setCurrentPage,
-        productsToRender,
-        loading } = usePagination()
+        productsToRender } = usePagination(productos)
 
     return (
         <section id="productos" className={styles.section__productos}>
