@@ -1,16 +1,83 @@
-# React + Vite
+# 🏛️ El Francés Antiques
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Aplicación web para la venta de antigüedades y objetos de colección.**
 
-Currently, two official plugins are available:
+El Francés Antiques es un proyecto desarrollado con React.js que busca ofrecer un espacio digital donde los usuarios puedan explorar productos disponibles, consultar sus características y conocer más sobre el negocio.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Tecnología   | Descripción                             |
+| ------------ | --------------------------------------- |
+| React.js     | Biblioteca para construir la interfaz   |
+| JavaScript   | Lenguaje de programación                |
+| CSS Modules  | Estilos encapsulados por componente     |
+| React Router | Navegación entre páginas                |
+| Vite         | Herramienta de desarrollo y compilación |
+| pnpm         | Gestor de paquetes                      |
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Funcionalidades
+
+- 🏠 **Inicio:** sección principal (Hero) y productos destacados con paginación.
+- 🛍️ **Catálogo:** visualización de los productos disponibles.
+- 📄 **Detalle de producto:** página individual con información de cada artículo.
+- 🔎 **Búsqueda por categoría:** permite filtrar los productos según su categoría.
+- 📑 **Paginación:** navegación entre las distintas páginas del catálogo.
+- 🔐 **Inicio de sesión:** acceso mediante usuarios registrados.
+- ⚙️ **Panel de administración:** acceso restringido a usuarios con rol de administrador.
+- 📬 **Contacto:** sección con información para comunicarse con el negocio.
+- 📱 **Diseño responsive:** adaptación a diferentes tamaños de pantalla.
+
+---
+
+## 💻 Instalación y ejecución local
+
+Para descargar y ejecutar el proyecto en tu equipo, seguí estos pasos:
+
+### 1. Clonar el repositorio
+
+```bash
+git clone URL_DEL_REPOSITORIO
+```
+
+### 2. Ingresar a la carpeta del proyecto
+
+```bash
+cd Frances_Antiques_React
+```
+
+### 3. Instalar las dependencias
+
+```bash
+pnpm install
+```
+
+### 4. Iniciar el servidor de desarrollo
+
+```bash
+pnpm dev
+```
+
+### 5. Abrir la aplicación
+
+Una vez iniciado el servidor, Vite mostrará en la terminal la dirección local para acceder al proyecto. Generalmente:
+
+```text
+http://localhost:5173/
+```
+
+---
+
+## 🔑 Acceso de administrador
+
+Para probar el inicio de sesión y acceder al panel de administración, podés utilizar las siguientes credenciales:
+
+| Campo          | Credencial             |
+| -------------- | ---------------------- |
+| **Email**      | `EMAIL_DEL_ADMIN`      |
+| **Contraseña** | `CONTRASEÑA_DEL_ADMIN` |
+
+Una vez iniciada la
