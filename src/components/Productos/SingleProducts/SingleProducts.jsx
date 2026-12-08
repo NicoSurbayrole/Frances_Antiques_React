@@ -1,7 +1,7 @@
 import styles from "./singleProducts.module.css"
 
 import { useContext } from "react"
-import { ProductosContext } from "../../../context/ProductosContext"
+import { ProductosContext } from "../../../context/Productos/ProductosContext.jsx"
 import { useParams } from "react-router"
 import { getSingleProduct } from "../../../utils/productos/getSingleProduct.js"
 

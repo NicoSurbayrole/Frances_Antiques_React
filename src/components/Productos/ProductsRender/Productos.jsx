@@ -1,7 +1,7 @@
 import styles from "./productos.module.css"
 
 import { useContext } from "react"
-import { ProductosContext } from "../../../context/ProductosContext.jsx"
+import { ProductosContext } from "../../../context/Productos/ProductosContext.jsx"
 
 import { usePagination } from "../../../hooks/usePagination.js"
 
