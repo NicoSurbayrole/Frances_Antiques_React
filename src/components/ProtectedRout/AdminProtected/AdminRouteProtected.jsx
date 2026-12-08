@@ -1,0 +1,12 @@
+import { useContext } from "react"
+import { UserContext } from "../../../context/User/UserContext"
+import { Navigate } from "react-router"
+
+
+export const AdminRouteProtected = ({ children }) => {
+    const { user } = useContext(UserContext)
+
+    if (!user || user.role !== "admin") return <Navigate to="/*" replace />
+
+    return children
+}
