@@ -2,7 +2,7 @@
 
 **Aplicación web para la venta de antigüedades y objetos de colección.**
 
-El Francés Antiques es un proyecto desarrollado con React.js que busca ofrecer un espacio digital donde los usuarios puedan explorar productos disponibles, consultar sus características y conocer más sobre el negocio.
+El Francés Antiques es una aplicación web desarrollada para un negocio dedicado a la venta de antigüedades y objetos de colección, con el objetivo de ofrecer un espacio donde los usuarios puedan conocer los productos disponibles y consultar información sobre cada pieza.
 
 ---
 
@@ -40,7 +40,7 @@ Para descargar y ejecutar el proyecto en tu equipo, seguí estos pasos:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/NicoSurbayrole/Frances_Antiques_React.git
 ```
 
 ### 2. Ingresar a la carpeta del proyecto
@@ -75,9 +75,9 @@ http://localhost:5173/
 
 Para probar el inicio de sesión y acceder al panel de administración, podés utilizar las siguientes credenciales:
 
-| Campo          | Credencial             |
-| -------------- | ---------------------- |
-| **Email**      | `EMAIL_DEL_ADMIN`      |
-| **Contraseña** | `CONTRASEÑA_DEL_ADMIN` |
+| Campo          | Credencial         |
+| -------------- | ------------------ |
+| **Email**      | `hernan@admin.com` |
+| **Contraseña** | `hernan1234`       |
 
 Una vez iniciada la
