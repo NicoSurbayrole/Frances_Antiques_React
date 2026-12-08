@@ -1,24 +1,24 @@
 import { Navbar } from "./components/navbar/nav/Navbar.jsx"
-import { Home } from "./components/Home/HomeRender/Home.jsx"
-import { Productos } from "./components/Productos/ProductsRender/Productos.jsx"
-import { Nosotros } from "./components/aboutUs/nosotros/Nosotros.jsx"
-import { Contacto } from "./components/Contacto/ContactoRender/Contacto.jsx"
 import { Footer } from "./components/footer/footerContain/Footer.jsx"
-import { NotFound } from "./components/error/notfound/NostFound.jsx"
+import { HomeScreen } from "./screens/HomeScreen.jsx"
+import { ProductosScreen } from "./screens/ProductosScreen.jsx"
+import { SingleProductScreen } from "./screens/SingleProductScreen.jsx"
+import { NosotrosScreen } from "./screens/NosotrosScreen.jsx"
+import { ContactoScreen } from "./screens/ContactoScreen.jsx"
+import { NotFoundScreen } from "./screens/NotFoundScreen.jsx"
 import { Route, Routes } from "react-router"
-import { SingleProduts } from "./components/Productos/SingleProducts/SingleProducts.jsx"
 
 function App() {
   return (
     <>
       <Navbar />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/productos" element={<Productos />} />
-        <Route path="/producto/:id" element={<SingleProduts />} />
-        <Route path="/aboutUs" element={<Nosotros />} />
-        <Route path="/contacto" element={<Contacto />} />
-        <Route path="/*" element={<NotFound />} />
+        <Route path="/" element={<HomeScreen />} />
+        <Route path="/productos" element={<ProductosScreen />} />
+        <Route path="/producto/:id" element={<SingleProductScreen />} />
+        <Route path="/aboutUs" element={<NosotrosScreen />} />
+        <Route path="/contacto" element={<ContactoScreen />} />
+        <Route path="/*" element={<NotFoundScreen />} />
       </Routes>
       <Footer />
     </>
