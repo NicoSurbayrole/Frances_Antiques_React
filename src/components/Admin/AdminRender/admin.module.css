@@ -1,0 +1,41 @@
+.admin__main {
+    height: calc(100vh - 55px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel__admin {
+    display: flex;
+    justify-content: center;
+    height: 70%;
+}
+
+.admin__options {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+    width: 400px;
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 0 10px 0 var(--primary-color);
+    border-radius: 10px;
+}
+
+.admin__btn {
+    width: 250px;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.admin__btn:active {
+    transform: scale(0.98);
+}
