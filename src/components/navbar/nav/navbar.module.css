@@ -10,3 +10,7 @@
   border-bottom: 1px solid rgba(198, 157, 35, 0.15);
 }
 
+.menu__responsibe {
+  display: flex;
+  gap: 20px;
+}

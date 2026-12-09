@@ -1,10 +1,10 @@
 @media (max-width:1100px) {
     .navbar {
-        padding: 0 40px;
+        padding: 0 30px;
     }
 
     .navbar__lista {
-        gap: 30px;
+        gap: 20px;
     }
 
     .navbar__link {
@@ -18,12 +18,15 @@
 }
 
 @media (max-width:950px) {
-    .header {
+    .header{
         margin-left: 20px;
     }
-
     .header__logoTitle {
-        font-size: 1.2rem;
+        font-size: 1rem;
+    }
+
+    .navbar__lista {
+        gap: 10px;
     }
 
     .navbar__link {
@@ -32,16 +35,8 @@
 }
 
 @media (max-width:850px) {
-    .header__logoTitle {
-        font-size: 1rem;
-    }
-
-    .header__logoSubtitle {
-        font-size: 0.8rem;
-    }
-
     .navbar__link {
-        font-size: 0.75rem;
+        font-size: 0.6rem;
     }
 }
 
@@ -50,15 +45,17 @@
         font-size: 1.4rem;
     }
 
-    .header__logoSubtitle {
-        font-size: 1rem;
-    }
-
     .navbar {
         display: none;
     }
 
     .header__menuContainer {
         visibility: visible;
+    }
+}
+
+@media (max-width:410px) {
+    .header__logoTitle {
+        font-size: 1rem;
     }
 }

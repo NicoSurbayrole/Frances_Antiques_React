@@ -8,12 +8,14 @@ import "../navbarQuerys.css"
 
 export const Navbar = () => {
     return (
-        <header className={styles.headerNav}>
+        <header className={`${styles.headerNav} headerNav`}>
             <NavLogo />
             <NavMenu />
-            <NavLogin />
-            <NavCart />
-            <NavMenuResponsive />
+            <div className={`${styles.menu__responsibe} menu__responsibe`}>
+                <NavLogin />
+                <NavCart />
+                <NavMenuResponsive />
+            </div>
         </header>
-    )   
+    )
 }
