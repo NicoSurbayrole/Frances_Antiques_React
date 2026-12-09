@@ -1,0 +1,9 @@
+@media (max-width: 500px) {
+    .paginacion {
+        width: 300px;
+    }
+
+    .btn__paginacion{
+        padding: 2px 10px;
+    }
+}
