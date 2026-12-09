@@ -21,3 +21,9 @@
     transform: translateX(50%);
     background-color: var(--primary-color);
 }
+
+.productos__content {
+    width: 100%;
+    max-width: 1115px;
+    margin: 0 auto;
+}

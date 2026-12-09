@@ -1,0 +1,26 @@
+.productos__filtros {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-inline: 15px;
+    box-sizing: border-box;
+    margin-top: 30px;
+}
+
+.productos__filtrosTitle {
+    color: #C9C4B8;
+}
+
+.productos__filtrosSelect {
+    border: 1px solid var(--primary-color);
+    padding: 5px 10px;
+    background-color: transparent;
+    color: #a8841e;
+    border-radius: 5px;
+}
+
+.productos__filtrosSelect option {
+    background-color: #0F0F0F;
+    border-radius: 5px;
+}

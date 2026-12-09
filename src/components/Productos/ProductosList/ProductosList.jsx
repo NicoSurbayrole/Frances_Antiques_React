@@ -5,7 +5,7 @@ import { useBlockScroll } from "../../../hooks/useBlockScroll.js"
 import { Loading } from "../../Loading/LoadingRender/Loading.jsx"
 
 export const ProductosList = ({ products, loading }) => {
-    const location = useLocation()
+    const location = useLocation()    
     useBlockScroll(location.pathname === "/productos" && loading)
     return (
         <>
