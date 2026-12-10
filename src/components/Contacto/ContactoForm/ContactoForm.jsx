@@ -11,8 +11,8 @@ export const ContactoForm = () => {
             <label className={styles.contacto__label} htmlFor="telefono">Telefono</label>
             <input className={styles.contacto__input} id="telefono" form="telefono" type="tel" placeholder="+54 11 1234 5678" />
             <label className={styles.contacto__label} htmlFor="asunto">Asunto</label>
-            <select className={`${styles.contacto__input} ${styles.contacto__inputSelect}`} name="asunto" id="asunto">
-                <option value="na" selected hidden>Seleccione un asunto</option>
+            <select defaultValue="na" className={`${styles.contacto__input} ${styles.contacto__inputSelect}`} name="asunto" id="asunto">
+                <option value="na" hidden>Seleccione un asunto</option>
                 <option value="tasacion">tasacion</option>
                 <option value="producto">producto</option>
                 <option value="otra">otra</option>
