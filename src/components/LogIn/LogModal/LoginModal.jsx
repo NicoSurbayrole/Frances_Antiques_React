@@ -2,6 +2,7 @@ import styles from "./loginModal.module.css"
 import { useState, useContext } from "react"
 import { getSingleUser } from "../../../utils/user/getSingleUser"
 import { UserContext } from "../../../context/User/UserContext"
+import { Link } from "react-router"
 
 export const LoginModal = ({ onClose }) => {
     const { setUser } = useContext(UserContext)
@@ -58,9 +59,9 @@ export const LoginModal = ({ onClose }) => {
                     </button>
                     <div className={styles.log__registesContain}>
                         <span>¿Todavía no te registraste?</span>
-                        <a className={styles.log__registerLink} href="/">
+                        <Link onClick={onClose} className={styles.log__registerLink} to="/registro">
                             Registrarse!
-                        </a>
+                        </Link>
                     </div>
                 </form>
             </div>
