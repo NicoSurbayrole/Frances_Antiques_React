@@ -1,4 +1,4 @@
-import styles from "./HeroInfo.module.css";
+import styles from "./heroInfo.module.css";
 
 
 export const HeroInfo = () => {
