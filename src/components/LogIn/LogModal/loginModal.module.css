@@ -8,6 +8,7 @@
      color: #c69d23;
      text-decoration: underline;
      cursor: pointer;
+     margin-left: 5px;
  }
 
  .login__blur {
@@ -86,7 +87,7 @@
      text-transform: uppercase;
  }
 
- /* .btn__logOut {
+ .btn__logOut {
      border: 1px solid var(--brd-color);
      background-color: transparent;
      color: #c69d23;
@@ -96,8 +97,8 @@
      width: 100%;
      cursor: pointer;
      transition: transform 0.3s ease-in-out;
- } */
+ }
 
- /* .btn__logOut:active {
+ .btn__logOut:active {
      transform: scale(0.98);
- } */
+ }
