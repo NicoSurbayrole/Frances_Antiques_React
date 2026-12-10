@@ -1,8 +1,4 @@
 @media (max-width:900px) {
-    .nosotros {
-        padding-top: 20px;
-    }
-
     .nosotros__title {
         font-size: 2rem;
     }
@@ -16,7 +12,21 @@
     }
 }
 
+@media (max-width: 850px) {
+    .nosotros {
+        padding-block: 0;
+    }
+
+    .nosotros__articleImg {
+        display: none;
+    }
+}
+
 @media (max-width: 600px) {
+
+    .nosotros {
+        padding-block: 20px;
+    }
 
     .nosotros__title {
         font-size: 1.6rem;
@@ -27,11 +37,11 @@
     }
 
     .nosotros__articeInfo_title {
-        font-size: 1rem;
+        font-size: 1.1rem;
     }
 
     .nosotros__parrafoContain {
-        font-size: 0.9rem;
+        font-size: 1rem;
         flex-wrap: wrap;
     }
 
@@ -39,4 +49,15 @@
         width: 100%;
         padding: 10px;
     }
+}
+
+@media (max-width: 450px) {
+    .nosotrosSuscribite__title {
+        font-size: 0.75rem;
+    }
+
+    .nosotros__form_btn{
+        font-size: 0.6rem;
+    }
+
 }

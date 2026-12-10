@@ -6,9 +6,9 @@ import "../nosotrosQuerys.css"
 
 export const Nosotros = () => {
     return (
-        <section id="nosotros" className={styles.nosotros}>
+        <section id="nosotros" className={`${styles.nosotros} nosotros`}>
             <NosotrosTitle />
-            <div className={styles.nosotros__articleImg_contain}>
+            <div className={`${styles.nosotros__articleImg_contain} nosotros__articleImg_contain`}>
                 <NosotrosImg />
                 <NosotrosInfoContain />
             </div>
