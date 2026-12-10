@@ -1,28 +1,10 @@
 @media (max-width:1100px) {
-    .navbar {
-        padding: 0 30px;
-    }
-
-    .navbar__lista {
-        gap: 20px;
-    }
-
-    .navbar__link {
-        text-align: center;
-    }
-
-    .navbar__link a {
-        white-space: normal;
-    }
-
-}
-
-@media (max-width:950px) {
-    .header{
-        margin-left: 20px;
-    }
     .header__logoTitle {
         font-size: 1rem;
+    }
+
+    .navbar {
+        padding: 0 30px;
     }
 
     .navbar__lista {
@@ -30,17 +12,26 @@
     }
 
     .navbar__link {
+        text-align: center;
         font-size: 0.8rem;
     }
 }
 
-@media (max-width:850px) {
-    .navbar__link {
-        font-size: 0.6rem;
+@media (max-width:900px) {
+    .headerNav {
+        padding: 5px;
+    }
+
+    .header {
+        display: none;
     }
 }
 
 @media (max-width:800px) {
+    .header {
+        display: flex;
+    }
+
     .header__logoTitle {
         font-size: 1.4rem;
     }
@@ -54,8 +45,26 @@
     }
 }
 
-@media (max-width:410px) {
+@media (max-width:550px) {
     .header__logoTitle {
         font-size: 1rem;
+    }
+
+    .cart__container svg,
+    .user__logoContainer svg {
+        height: 26px;
+        width: 26px;
+    }
+}
+
+@media (max-width:400px) {
+    .header {
+        display: none;
+    }
+
+    .menu__responsibe {
+        flex: 1;
+        justify-content: space-between;
+        margin: 0 20px;
     }
 }

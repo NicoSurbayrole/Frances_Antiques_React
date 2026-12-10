@@ -2,7 +2,7 @@ import styles from "./navLogo.module.css"
 
 export const NavLogo = () => {
     return (
-        <div className={styles.header}>
+        <div className={`${styles.header} header`}>
             <span className={styles.header__logoIcon}>&#9886;</span>
             <div>
                 <a className={styles.header_logoLink} href="">

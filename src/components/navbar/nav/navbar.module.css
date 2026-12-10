@@ -3,8 +3,8 @@
   top: 0;
   z-index: 10;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   background-color: var(--bg-color-800);
   color: var(--text-color-100);
   border-bottom: 1px solid rgba(198, 157, 35, 0.15);
@@ -13,4 +13,5 @@
 .menu__responsibe {
   display: flex;
   gap: 20px;
+  /* margin-right: 20px; */
 }
