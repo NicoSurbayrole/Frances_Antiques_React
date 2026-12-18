@@ -3,6 +3,8 @@ import { useState, useContext } from "react"
 import { getSingleUser } from "../../../utils/user/getSingleUser"
 import { UserContext } from "../../../context/User/UserContext"
 import { Link } from "react-router"
+import Swal from "sweetalert2"
+
 
 export const LoginModal = ({ onClose }) => {
     const { setUser } = useContext(UserContext)
@@ -21,7 +23,14 @@ export const LoginModal = ({ onClose }) => {
             setUser(userFilter)
             setError(false)
             onClose()
-            alert("Sesion iniciada correctamente")
+            Swal.fire({
+                title: "Sesion Iniciada!",
+                icon: "success",
+                timer: 2000,
+                showConfirmButton: false,
+                background: "#0F0F0F",
+                color: "#C69D23",
+            });
             e.target.reset()
         } else {
             setError(true)

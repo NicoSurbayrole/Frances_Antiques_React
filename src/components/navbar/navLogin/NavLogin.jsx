@@ -2,6 +2,7 @@ import styles from "./navLogin.module.css"
 import { useState, useContext } from "react"
 import { LoginModal } from "../../LogIn/LogModal/LoginModal";
 import { UserContext } from "../../../context/User/UserContext";
+import Swal from "sweetalert2";
 
 export const NavLogin = () => {
     const [isLoginOpen, setIsLoginOpen] = useState(false);
@@ -10,7 +11,14 @@ export const NavLogin = () => {
     const isLogged = Boolean(user);
 
     const handleLoggOut = () => {
-        alert("Sesion cerrada")
+        Swal.fire({
+            title: "Sesion Cerrada!",
+            icon: "success",
+            timer: 2000,
+            showConfirmButton: false,
+            background: "#0F0F0F",
+            color: "#C69D23",
+        });
         setUser(null)
     }
 
